@@ -1,0 +1,42 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.log
+
+# === Virtual environment ===
+venv/
+env/
+.venv/
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+
+# === Streamlit ===
+.streamlit/
+
+# === Jupyter / Temporary files ===
+.ipynb_checkpoints
+*.ipynb
+
+# === Data / Outputs ===
+results/
+outputs/
+*.csv
+*.json
+*.xlsx
+
+# === Model & Checkpoints ===
+models/
+*.pt
+*.pth
+*.h5
+
+# === System files ===
+.DS_Store
+Thumbs.db
+
+# === Environment variables ===
+.env
+*.bak
