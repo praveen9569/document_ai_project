@@ -13,12 +13,9 @@ env/
 .vscode/
 .idea/
 
-# === Streamlit ===
-.streamlit/
 
-# === Jupyter / Temporary files ===
-.ipynb_checkpoints
-*.ipynb
+
+
 
 # === Data / Outputs ===
 results/
